@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.mov
+*.MOV
+*.mp4
+*.m4a
+*_cut.*
+transcript.json
+transcript*.json
+cuts.json
+cuts*.json
+.claude/settings.local.json
